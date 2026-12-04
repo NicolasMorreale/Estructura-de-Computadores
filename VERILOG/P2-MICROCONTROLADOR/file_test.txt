@@ -1,0 +1,15 @@
+microc_tb.v
+microc.v
+memprog.v
+componentes.v
+alu.v
+preprocess.v
+nube_roja.v
+compl1.v
+sum8.v
+fa.v
+ul8.v
+cl.v
+mux4_1.v
+mux2_8.v
+flags.v
